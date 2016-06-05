@@ -41,20 +41,22 @@ Généralement, des mécanismes d'authentification permettent d'éviter que quic
 
 **Configuration:**
 
-1) **sip.conf**, utilisé pour la configuration global du serveur ainsi que l'ajout d'utilisateurs. 
+1) **sip.conf**, utilisé pour la configuration global du serveur ainsi que l'ajout d'utilisateurs. Ce fichier se trouve à l'adresse /etc/asterisk/sip.conf.
 
 _Architecture d'ajout de user:_![](http://i.imgur.com/JhY9zoL.png?1)
 _Users dans SIP.conf:_![](http://i.imgur.com/VgHHDp2.png?1)
 
-2) **extensions.conf**, plan de numérotation utilisé pour configurer quoi faire en fonction d'une action. 
+2) **extensions.conf**, plan de numérotation utilisé pour configurer quoi faire en fonction d'une action. Ce fichier se trouve à l'adresse /etc/asterisk/extensions.conf. 
 
 _Principe: exten => extension,priorité,action._
 ![](http://i.imgur.com/vVVtGon.png?1)
 
-3) **voicemail.conf**, utilisé pour configurer la messagerie vocale.
+3) **voicemail.conf**, utilisé pour configurer la messagerie vocale. Ce fichier se trouve à l'adresse /etc/asterisk/voicemail.conf.
 ![](http://i.imgur.com/XMrtp6i.png?1)
 
-4) Plus éventuellement d'autres fichiers intéressants tels que **features.conf** qui permet par exemple de configurer un parking d'appel.
+4) Plus éventuellement d'autres fichiers intéressants tels que **features.conf** qui permet par exemple de configurer un parking d'appel. 
+
+Pour se connecter en mode client au serveur: commande **rasterisk**. Une fois connecté on peut voir des informations liées au serveur telles que la liste des users avec **sip show users**. Il est également important de faire un **reload** en CLI après chaques modifications d'un ficher de configuration pour que celle-ci soit prise en compte.
 
 **Le softphone**
 
