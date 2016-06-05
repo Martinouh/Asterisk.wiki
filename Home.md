@@ -60,11 +60,14 @@ _Principe: exten => extension,priorité,action._
 
 X-LITE,car son interface est très intuitive et permet son utilisation en toute simplicité. De plus il propose gratuitement des services tels qu'un chat, différents modes,...
 
-                                               _Enregistrer son compte avec X-LITE:_
+                                              Enregistrer son compte avec X-LITE:
 ![Enregistrer compte](http://i.imgur.com/ImkkNq2.png)
 
-                                               _Enregistrement auprès du registrar_
+                                               Enregistrement auprès du registrar
 ![](http://i.imgur.com/bz2v7iR.png)
+
+_Capture SIP d'une communication:_
+![](http://i.imgur.com/4EU3BtQ.png?1)
 
  
 
