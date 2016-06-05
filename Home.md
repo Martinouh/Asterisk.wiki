@@ -53,14 +53,17 @@ _Principe: exten => extension,priorité,action._
 
 3) **voicemail.conf**, utilisé pour configurer la messagerie vocale.
 ![](http://i.imgur.com/XMrtp6i.png?1)
-Quel softphone?
+
+4) Plus éventuellement d'autres fichiers intéressants tels que **features.conf** qui permet par exemple de configurer un parking d'appel.
+
+**Le softphone**
 
 X-LITE,car son interface est très intuitive et permet son utilisation en toute simplicité. De plus il propose gratuitement des services tels qu'un chat, différents modes,...
 
                                                _Enregistrer son compte avec X-LITE:_
 ![Enregistrer compte](http://i.imgur.com/ImkkNq2.png)
 
-                                               _Enregistrement au près du registrar_
+                                               _Enregistrement auprès du registrar_
 ![](http://i.imgur.com/bz2v7iR.png)
 
  
